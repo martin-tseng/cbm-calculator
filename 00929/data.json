@@ -2,9 +2,9 @@
   "code": "00929",
   "name": "復華台灣科技優息",
   "price": {
-    "price": 23.45,
-    "date": "2026-12-29",
-    "source": "臺灣證券交易所"
+    "price": 23.35,
+    "date": "2026-12-30",
+    "source": "FinMind"
   },
   "dividends": [
     {
@@ -152,9 +152,10 @@
       "source": "FinMind"
     }
   ],
-  "updatedAt": "2026-12-29T15:26:05.638Z",
+  "updatedAt": "2026-12-30T14:41:50.696Z",
   "log": [
-    "TWSE股價:2026-12-29 23.45",
+    "TWSE股價失敗:fetch failed",
+    "FinMind股價:2026-12-30 23.35",
     "FinMind配息:24筆",
     "TWSE除息預告:0筆"
   ]
