@@ -79,7 +79,7 @@
 
 <div class="ask">
   <div class="ask-title">這筆該刷哪張?</div>
-  <input id="q" placeholder="輸入通路,例:超商、蝦皮、日本、加油" oninput="rank(this.value)" autocomplete="off">
+  <input id="q" placeholder="輸入通路,例:超商、蝦皮、日本、充電、尿布" oninput="rank(this.value)" autocomplete="off">
   <div class="chips" id="chips"></div>
   <div id="rankOut"></div>
 </div>
@@ -161,7 +161,10 @@
     {key:'外送', words:['外送','ubereats','uber eats','foodpanda','熊貓']},
     {key:'串流', words:['串流','訂閱','netflix','spotify','youtube','disney','chatgpt','claude','kkbox']},
     {key:'餐飲', words:['餐飲','餐廳','吃飯','咖啡','美食','聚餐']},
-    {key:'加油', words:['加油','中油','台塑','油錢']},
+    {key:'充電', words:['充電','電車','電動車','特斯拉','tesla','超充','mycharge','u-power','upower','evoasis','源點','evalue','華城','icharging','gogoro','換電','來電','ampgo','特爾']},
+    {key:'婦幼', words:['婦幼','嬰兒','嬰童','寶寶','育兒','尿布','奶粉','孕婦','孕期','母嬰','媽咪愛','卡多摩','麗嬰房','童裝','彌月']},
+    {key:'藥妝', words:['藥妝','藥局','康是美','屈臣氏','寶雅','松本清','札幌','杏一','大樹藥','丁丁','日藥本舖','tomod','葉酸','保養']},
+    {key:'量販', words:['量販','超市','全聯','大全聯','家樂福','萬家福','樂家康','愛買','大潤發','美廉社','lopia']},
     {key:'LINE Pay', words:['linepay','line pay','行動支付','街口']},
     {key:'Costco', words:['costco','好市多','科斯特']},
     {key:'日本', words:['日本','東京','大阪','京都','北海道','沖繩','日幣']},
@@ -169,7 +172,7 @@
     {key:'旅遊', words:['旅遊','機票','訂房','飯店','航空','旅行社']},
     {key:'一般', words:['一般','其他','國內','繳費']}
   ];
-  const DOMESTIC = ['超商','網購','外送','串流','餐飲','加油','LINE Pay','Costco','旅遊','一般'];
+  const DOMESTIC = ['超商','網購','外送','串流','餐飲','充電','婦幼','藥妝','量販','LINE Pay','Costco','旅遊','一般'];
   let curCat = null, showAll = false;
 
   function findCat(q){
